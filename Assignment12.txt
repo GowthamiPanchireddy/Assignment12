@@ -1,0 +1,89 @@
+1. Print numbers from 1 to 20, but skip the multiples of 3.
+   public class SkipMultiplesOf3 {
+    public static void main(String[] args) {
+        for (int i = 1; i <= 20; i++) {
+            if (i % 3 == 0) {
+                continue;
+            }
+            System.out.print(i + " ");
+        }
+    }
+}
+
+
+2. Print squares of numbers from 1 to 10.
+   public class Squares1to10 {
+    public static void main(String[] args) {
+        for (int i = 1; i <= 10; i++) {
+            int square = i * i;
+            System.out.println("Square of " + i + " = " + square);
+        }
+    }
+}
+
+   
+3. Calculate the sum of the digits of a given number.
+   import java.util.Scanner;
+
+public class SumOfDigits {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a number: ");
+        int num = sc.nextInt();
+        int original = num;  
+        int sum = 0;
+
+        while (num > 0) {
+            int digit = num % 10;   
+            sum += digit;          
+            num /= 10;             
+        }
+
+        System.out.println("Sum of digits of " + original + " = " + sum);
+    }
+}
+
+4. Find the number of digits in a given number.
+   import java.util.Scanner;
+public class CountDigits {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter a number: ");
+        int num = sc.nextInt();
+        int count = 0;
+        int temp = num;
+        if (num == 0) {
+            count = 1; 
+        } else {
+            while (temp != 0) {
+                temp /= 10;   
+                count++;
+            }
+        }
+
+        System.out.println("Number of digits in " + num + " = " + count);
+    }
+}
+
+5. Check if a number is a palindrome or not.
+   Class Palindrome{
+      public static void main(String [] args){
+         int num=234;
+         int rev=0;
+         int temp=num;
+         while(temp>0){
+            int digit=temp % 10;
+            rev=rev* 10+digit;
+          }
+        if(sum==rev){
+           System.out.println("is palindrom");
+          }
+           else{
+              System.out.println("is not an palindrom");
+            }
+       }
+}
+
+
+
